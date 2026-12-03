@@ -40,6 +40,11 @@ def menu():
         if not 0 <= choice <= 5:
             print("Invalid choice, please enter again.\n")
     return choice
+def print_header(message):
+        print("")
+        print("==============================================")
+        print(message)
+        print("==============================================")
 
 
 def go():
@@ -61,7 +66,7 @@ def go():
     print("Good bye.")
 
 def add_item():
-    print("Add an item")
+    print_header("Add an item")
     print("\nItem types:")
     print("1. Digital Camera")
     print("2. Laptop")
@@ -80,7 +85,7 @@ def add_item():
         print("Invalid item type.")
 
 def display_items():
-    print("")
+    print_header("")
     print("==============================================")
     print("Display available items")
     print("==============================================")
@@ -92,7 +97,7 @@ def display_items():
             print(i[0], i[1])
             
 def loan_item():
-    print("")
+    print_header("")
     print("==============================================")
     print("Loan an item")
     print("==============================================")
@@ -128,7 +133,7 @@ def loan_item():
                 print("Invalid item type.")
 
 def return_item():
-            print("")
+            print_header("")
             print("==============================================")
             print("Return an item")
             print("==============================================")
