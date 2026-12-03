@@ -46,10 +46,7 @@ def go():
     choice = menu()
     while choice != 0:
         if choice == 1:
-            print("")
-            print("==============================================")
             print("Add an item")
-            print("==============================================")
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -149,8 +146,6 @@ def go():
         choice = menu()
 
     print("Good bye.")
-
-
 
 
 
